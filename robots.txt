@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /assets/icons/
+Disallow: /*?*
+
+Sitemap: https://anchousab.github.io/web-design/sitemap.xml
